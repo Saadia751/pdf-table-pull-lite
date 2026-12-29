@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pdf-table-pull-lite"
-version = "1.4.0"
+version = "1.4.1"
 description = "Pull the tables out of a text PDF into CSV files. Runs locally. CLI and optional MCP server."
 readme = "README.md"
 license = "MIT"
@@ -14,7 +14,7 @@ requires-python = ">=3.10"
 dependencies = [
   "pdfplumber>=0.10",
 ]
-keywords = ["pdf", "table", "csv", "extract", "pdf-to-csv", "pdfplumber", "cli", "mcp", "mcp-server"]
+keywords = ["pdf", "table", "csv", "extract", "pdf-to-csv", "pdf-table-extraction", "table-extraction", "pdfplumber", "cli", "mcp", "mcp-server"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Environment :: Console",
@@ -27,8 +27,10 @@ classifiers = [
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
   "Topic :: Office/Business",
   "Topic :: Text Processing",
+  "Topic :: Scientific/Engineering :: Information Analysis",
   "Topic :: Utilities",
 ]
 
@@ -42,6 +44,8 @@ Source = "https://github.com/tidybytetools/pdf-table-pull-lite"
 Issues = "https://github.com/tidybytetools/pdf-table-pull-lite/issues"
 Changelog = "https://github.com/tidybytetools/pdf-table-pull-lite/blob/main/CHANGELOG.md"
 Buy = "https://tidybyte.gumroad.com/l/hkxqxh"
+"Free web tool" = "https://tidybytetools.com/tools/pdf-table-pull/"
+Apify = "https://apify.com/tidybytetools/pdf-table-pull"
 
 
 [project.scripts]

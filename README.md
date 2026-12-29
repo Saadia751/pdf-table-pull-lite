@@ -7,7 +7,7 @@
   </a>
 </p>
 
-# pdf-table-pull-lite
+# pdf-table-pull-lite: PDF table extractor to CSV
 
 <!-- tbt-top-cta -->
 [![Run it hosted, no install](https://img.shields.io/badge/Run%20it%20hosted-no%20install-0b7285?style=for-the-badge)](https://apify.com/tidybytetools/pdf-table-pull?ref=readme_top_button)
@@ -23,10 +23,11 @@
 [![Apify](https://apify.com/actor-badge?actor=tidybytetools/pdf-table-pull)](https://apify.com/tidybytetools/pdf-table-pull?ref=readme)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tidybytetools/pdf-table-pull-lite)
 [![PyPI](https://img.shields.io/pypi/v/pdf-table-pull-lite)](https://pypi.org/project/pdf-table-pull-lite/)
+[![Downloads](https://img.shields.io/pypi/dm/pdf-table-pull-lite)](https://pypi.org/project/pdf-table-pull-lite/)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/pdf-table-pull-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/pdf-table-pull-lite)
 [![Glama](https://glama.ai/mcp/servers/tidybytetools/pdf-table-pull-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/pdf-table-pull-lite)
 
-🌐 [English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+🌐 [English](https://github.com/tidybytetools/pdf-table-pull-lite/blob/main/README.md) · [日本語](https://github.com/tidybytetools/pdf-table-pull-lite/blob/main/README.ja.md) · [简体中文](https://github.com/tidybytetools/pdf-table-pull-lite/blob/main/README.zh-CN.md) · [Español](https://github.com/tidybytetools/pdf-table-pull-lite/blob/main/README.es.md) · [Português (Brasil)](https://github.com/tidybytetools/pdf-table-pull-lite/blob/main/README.pt-BR.md)
 
 **Free. No API key. Runs on your own computer, so your PDFs stay with you.**
 
@@ -45,6 +46,15 @@ Need it in the cloud with no install? The pay-per-use version is on [Apify](http
 
 **Alternative to:** pdfplumber, Camelot and tabula-py, when you want a ready command and a list of skipped scan pages instead of code.
 
+## Quickstart (about 10 seconds)
+
+```bash
+pip install pdf-table-pull-lite
+pdf-table-pull-lite statement.pdf   # one CSV per table, in statement_tables/
+```
+
+The output of a real run is in the example below.
+
 ## Example
 
 From a real text PDF (`ruled.pdf` in the tests folder), the first table was saved as this CSV:
@@ -57,7 +67,7 @@ South,980,(40)
 
 The same file also had 3 more tables. The tool writes one CSV file per table. Scanned, image-only pages are skipped and listed. This free tool does not write Excel and does not do OCR.
 
-![A terminal run of pdf-table-pull-lite pulling the first table from a PDF into a CSV file](docs/demo.gif)
+![A terminal run of pdf-table-pull-lite pulling the first table from a PDF into a CSV file](https://raw.githubusercontent.com/tidybytetools/pdf-table-pull-lite/main/docs/demo.gif)
 
 Need Excel output, scanned PDFs or tables joined across pages? The paid version does that: **[pdf-table-pull on Gumroad](https://tidybyte.gumroad.com/l/hkxqxh?utm_source=github&utm_medium=readme&utm_campaign=pdf-table-pull-lite)**
 
@@ -340,6 +350,12 @@ It runs the code in the same tag you pick, with a fixed pdfplumber version. No A
 pip install pdfplumber "mcp<2"
 python3 -m unittest discover tests
 ```
+
+## Use it hosted / no install
+
+- **Free web tool, no install:** [Free PDF table preview in your browser](https://tidybytetools.com/tools/pdf-table-pull/). It runs in your browser.
+- **Hosted API on Apify, no install:** [PDF Table Extractor on Apify](https://apify.com/tidybytetools/pdf-table-pull?ref=readme). Upload a PDF and get the tables as CSV, Excel or JSON, with no install.
+- **Local and free:** this package, on your own computer.
 
 ## FAQ
 

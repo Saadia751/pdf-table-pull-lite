@@ -12,7 +12,7 @@ Usage:
 import argparse, csv, os, re, sys
 from collections import Counter
 
-__version__ = "1.4.0"
+__version__ = "1.4.1"
 PRO_URL = "https://tidybyte.gumroad.com/l/hkxqxh"
 PRO_LINE = f"Need Excel output, scanned PDFs or tables joined across pages? pdf-table-pull (paid): {PRO_URL}"
 

@@ -2,6 +2,11 @@
 
 What changed in pdf-table-pull-lite, newest first.
 
+## 1.4.1 - 2026-12-29
+
+- README: search-phrase title, PyPI downloads badge, a 10-second quickstart and a "Use it hosted / no install" section linking the free web tool and the hosted Apify version. Links to images and translations are absolute, so the PyPI page shows them.
+- PyPI metadata: added project URLs for the free web tool and the Apify version, more keywords, and Python 3.14 and topic classifiers. No code changes.
+
 ## 1.4.0 - 2026-12-15
 
 - **Borderless tables found.** `auto` now finds tables with no border lines from how the words line up (3 or more rows in steady columns), instead of pdfplumber's text strategy. On the public [benchmark](https://github.com/tidybytetools/benchmark) cases this fixes the two borderless tables that sat between paragraphs (0% before), and it no longer turns whole pages of running text into fake tables. Tests built from the benchmark cases are in `tests/test_bench_cases.py`.
